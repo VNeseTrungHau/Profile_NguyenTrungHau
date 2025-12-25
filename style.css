@@ -1,0 +1,224 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ===== HOME PAGE ===== */
+.home {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a, #38bdf8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.home-container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 60px 80px;
+  border-radius: 32px;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+
+  display: flex;            /* bắt buộc phải có */
+  flex-direction: column !important;   /* xếp theo cột */
+  align-items: center;      /* căn giữa theo chiều ngang */
+}
+
+
+
+/* Căn chữ ngay ngắn */
+.home-container h1 {
+  font-size: 44px;
+  margin-bottom: 12px;
+  letter-spacing: 1.5px;
+}
+
+.home-container p {
+  font-size: 16px;
+  margin-bottom: 35px;
+  opacity: 0.9;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 14px 44px;
+  background: white;
+  color: #2563eb;
+  border-radius: 60px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  color: #000;
+  background:linear-gradient(135deg,#0ff,#09f);
+  box-shadow: 0 0 25px #0ff, 0 0 50px #09f;
+  transform: translateY(-3px);
+}
+
+/* ===== PROFILE ===== */
+.profile {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #38bdf8, #6366f1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #1e3a8a;
+}
+
+.profile-card {
+  width: 520px;
+  padding: 45px;
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 30px 70px rgba(0,0,0,0.35);
+  text-align: center;
+}
+
+/* ===== HEADER ===== */
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/* ===== TEXT ===== */
+.subtitle {
+  opacity: 0.8;
+  margin-top: 5px;
+}
+
+/* ===== DIVIDER ===== */
+.divider {
+  height: 2px;
+  background: linear-gradient(to right, transparent, #2563eb, transparent);
+  margin: 25px 0;
+}
+
+/* NAV */
+.feature {
+    width: 100%;
+    color:#1e3a8a
+}
+.feature ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  margin: 15px 0;
+}
+
+.feature li {
+  flex: 1 ;              /* mỗi mục 1 phần bằng nhau */
+  text-align: center;
+  white-space: nowrap;
+}
+
+
+.feature a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 10px;
+  font-size: 14px;
+}
+
+/*===Button cho nav===*/
+
+/*===personal===*/
+.personal {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 14px 44px;
+  background: white ;
+  color: #4e7acc;
+  border-radius: 60px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.personal:hover {
+  color: #000;
+  background:linear-gradient(135deg,#0ff,#09f);
+  box-shadow: 0 0 25px #0ff, 0 0 50px #09f;
+  transform: translateY(-3px);
+}
+
+/*===biography==*/
+.biography {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 14px 44px;
+  background: white;
+  color: #4e7acc;
+  border-radius: 60px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.biography:hover {
+  color: #000;
+  background:linear-gradient(135deg,#0ff,#09f);
+  box-shadow: 0 0 25px #0ff, 0 0 50px #09f;
+  transform: translateY(-3px);
+}
+
+/*===achievement==*/
+.achievement {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 14px 44px;
+  background: white ;
+  color: #4e7acc;
+  border-radius: 60px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.achievement:hover {
+  color: #000;
+  background:linear-gradient(135deg,#0ff,#09f);
+  box-shadow: 0 0 25px #0ff, 0 0 50px #09f;
+  transform: translateY(-3px);
+}
+
+/*===contact===*/
+.contact {
+  margin-top: 10px;
+  display: inline-block;
+  padding: 14px 44px;
+  background: white ;
+  color: #4e7acc;
+  border-radius: 60px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact:hover {
+  color: #000;
+  background:linear-gradient(135deg,#0ff,#09f);
+  box-shadow: 0 0 25px #0ff, 0 0 50px #09f;
+  transform: translateY(-3px);
+}
+
+
+/* ===== INFO ===== */
+.profile-info {
+  text-align: left;
+  line-height: 1.7;
+}
+
